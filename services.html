@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-TW" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
   <meta charset="UTF-8">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>症狀與治療項目 - 卓立物理治療所（台北院區）</title>
   <meta property="og:url" content="https://www.outstandingpt.com/services.html">
@@ -23,11 +25,11 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
-      "@id": "https://www.outstandingpt.com/services.html",
-      "name": "卓立物理治療所",
+      "@id": "https://www.outstandingpt.com/#clinic",
+      "name": "卓立物理治療所（台北院區）",
       "image": "https://www.outstandingpt.com/images/zhuoli-sign.webp",
       "description": "專業的物理治療團隊，提供優質的復健治療服務",
-      "url": "https://www.outstandingpt.com/services.html"
+      "url": "https://www.outstandingpt.com/"
     }
   </script>
   <script type="application/ld+json">
@@ -682,24 +684,34 @@
     gtag('config', 'G-XBVCMTFZMG');
   </script>
   <script src="analytics-events.js" defer></script>
+  <link rel="stylesheet" href="redesign.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <div id="header-nav-container"></div>
-  <script>
-    fetch('header-nav.html')
-      .then(res => res.text())
-      .then(html => {
-        document.body.insertAdjacentHTML('afterbegin', html);
-        const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-        const currentLink = document.querySelector(`nav a[href="${currentPath}"]`);
-        if (currentLink) currentLink.setAttribute('aria-current', 'page');
-        document.getElementById('header-nav-container').remove();
-      });
-  </script>
+<body class="page-services">
+  <header class="site-header nav">
+  <div class="nav-shell wrap">
+    <a class="skip-link" href="#main-content">跳到主要內容</a>
+    <a class="site-brand" href="index.html" aria-label="卓立物理治療所台北院區首頁">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-wordmark"><strong>卓立物理治療所</strong><small>台北院區 · Outstanding PT</small></span>
+    </a>
+    <nav class="site-nav" id="primary-navigation" aria-label="主要導覽">
+      <a href="index.html" data-track-event="nav_click">首頁</a>
+      <a href="services.html" data-track-event="nav_click">治療項目</a>
+      <a href="team.html" data-track-event="nav_click">醫療團隊</a>
+      <a href="about.html" data-track-event="nav_click">關於卓立</a>
+      <a href="news.html" data-track-event="nav_click">最新消息</a>
+      <a href="contact.html" data-track-event="nav_click">聯絡交通</a>
+    </nav>
+    <a class="nav-booking" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="header">LINE 預約 <span aria-hidden="true">↗</span></a>
+    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="開啟選單"><span></span><span></span></button>
+  </div>
+</header>
 
   <main id="main-content">
+<section class="page-hero" aria-labelledby="page-title"><div class="page-hero-inner wrap"><div class="page-hero-copy"><p class="eyebrow">卓立物理治療所 · 台北院區 / 症狀與治療</p><h1 id="page-title">從身體狀況選擇治療方向</h1><p>先了解常見症狀與服務內容，再由治療師依現場評估安排合適的計畫。</p></div><figure class="page-hero-photo"><img src="images/clinic-room3.webp" alt="卓立物理治療所的儀器治療設備" loading="eager"></figure></div></section>
   <section class="section">
-    <h1>症狀與治療項目</h1>
+
     <p class="section-intro">卓立物理治療所（台北院區）先從您的症狀、生活情境與復健目標開始評估，再安排合適的治療項目。以下整理常見需求與服務內容，方便您判斷是否適合預約評估。</p>
 
     <h2 class="service-section-heading">常見症狀與需求</h2>
@@ -731,7 +743,7 @@
     </div>
 
     <h2 class="service-section-heading">治療項目</h2>
-    
+
     <div class="treatment-category" id="exercise-therapy">
       <h3>運動治療（個人/小團體）</h3>
       <div class="services">
@@ -901,19 +913,27 @@ KKT 是一項利用聲波共振原理來調整頸椎與脊髓平衡的高階治�
     </div>
   </section>
 
-  </main>
-  <footer>
-    <p>© 2026 卓立物理治療所（台北院區）</p>
-    <p class="footer-note">本網站提供的復健與運動治療資訊由專業物理治療師團隊撰寫，僅供衛教參考。實際治療計畫需由現場專業評估後決定。</p>
-  </footer>
+  <section class="subpage-faq" aria-labelledby="services-faq-title">
+    <div class="layout-wrap wrap">
+      <h2 id="services-faq-title">治療項目常見問題</h2>
+      <div class="faq-list">
+        <details><summary>哪些症狀可以預約卓立物理治療所評估？</summary><p>常見可預約評估的需求包含肩頸痠痛、頭痛、下背痛、骨盆不穩、久坐不適、脊椎側彎、術後復健、運動傷害、骨盆底肌與產後需求、水腫、疤痕與慢性緊繃。</p></details>
+        <details><summary>卓立物理治療所台北院區有哪些治療項目？</summary><p>治療項目包含脊椎減壓運動 SPS、動態神經肌肉穩定術 DNS、骨盆底肌鍛鍊 PFS、顱薦平衡 CST &amp; SER、內臟筋膜放鬆 VM、淋巴引流 LDT、拮抗鬆弛術 SCS、聚焦式震波 ESWT、高能量雷射 HILT 與聲波動力平衡治療 KKT。</p></details>
+        <details><summary>不確定適合哪一種治療項目怎麼辦？</summary><p>建議先透過 LINE 說明主要不適與希望時段，實際治療安排會依現場評估、症狀狀態與復健目標決定。</p></details>
+      </div>
+    </div>
+  </section>
 
-  <div id="floating-btns-container"></div>
-  <script>
-    fetch('floating-buttons.html')
-      .then(res => res.text())
-      .then(html => {
-        document.getElementById('floating-btns-container').innerHTML = html;
-      });
-  </script>
+  </main>
+  <footer class="site-footer closing">
+  <div class="layout-wrap wrap footer-top">
+    <div><p class="eyebrow">卓立物理治療所 · 台北院區</p><h2>預約台北院區評估</h2><p>歡迎先透過 LINE 告訴我們您的主要不適與希望時段，由團隊協助安排評估。</p><a class="button button-primary" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="footer">LINE 預約 <span aria-hidden="true">↗</span></a></div>
+    <nav class="footer-links" aria-label="頁尾導覽"><a href="index.html">首頁</a><a href="services.html">治療項目</a><a href="team.html">醫療團隊</a><a href="about.html">關於卓立</a><a href="contact.html">聯絡交通</a><a href="news.html">最新消息</a><a href="recruitment.html">人才招募</a><a href="https://www.facebook.com/profile.php?id=61575688389384" target="_blank" rel="noopener noreferrer" data-track-event="social_click" data-track-platform="facebook" data-track-placement="footer">Facebook ↗</a></nav>
+  </div>
+  <div class="layout-wrap wrap footer-bottom"><span>© 2026 卓立物理治療所（台北院區）</span><p>本網站資訊僅供衛教參考，實際治療計畫需由現場專業評估後決定。</p></div>
+</footer>
+<div class="mobile-action"><a class="button button-primary" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="mobile">LINE 預約 <span aria-hidden="true">↗</span></a></div>
+
+
 </body>
 </html>
