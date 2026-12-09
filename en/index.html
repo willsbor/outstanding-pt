@@ -27,18 +27,60 @@
   <link rel="stylesheet" href="/redesign.css">
   <link rel="stylesheet" href="/en/site.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://outstandingpt.com/en/#webpage",
-  "url": "https://outstandingpt.com/en/",
-  "name": "Physical Therapy in Taipei",
-  "description": "Physical therapy near Songjiang Nanjing MRT Exit 1. See treatment options and request an assessment on LINE.",
-  "inLanguage": "en",
-  "about": {
-    "@id": "https://outstandingpt.com/#clinic"
-  }
-}
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://outstandingpt.com/en/#webpage",
+      "url": "https://outstandingpt.com/en/",
+      "name": "Physical Therapy in Taipei",
+      "description": "Physical therapy near Songjiang Nanjing MRT Exit 1. See treatment options and request an assessment on LINE.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://outstandingpt.com/#clinic"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send your main concern, preferred times and contact details on LINE. The clinic will reply to confirm your appointment. You can also call the clinic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I bring to my first visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Note when your symptoms began and which daily activities or sports are affected. Bring any relevant imaging reports, diagnoses or records from past treatment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is my treatment plan decided?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your physical therapist assesses your symptoms, movement and goals in person. The plan may include manual therapy, exercise, equipment-based treatment or exercises to do at home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What services does the clinic offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Taipei clinic offers exercise therapy, manual therapy and equipment-based treatment. Options include spinal decompression exercises (SPS), Dynamic Neuromuscular Stabilization (DNS) and pelvic floor muscle training."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get to the Taipei clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn left from Exit 1 of Songjiang Nanjing MRT Station. The clinic is at 3F-2, No. 100, Sec. 2, Nanjing E. Rd., Zhongshan District, Taipei City."
+          }
+        }
+      ]
+    }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XBVCMTFZMG"></script>
   <script>
@@ -75,8 +117,8 @@
     <section class="home-hero" data-enter aria-labelledby="page-title">
       <div class="layout-wrap wrap hero-layout">
         <div class="hero-copy">
-          <h1 id="page-title">Physical therapy in Taipei</h1>
-          <p class="hero-lead">Visit our clinic near Songjiang Nanjing MRT Exit 1. We start with an assessment and discuss a treatment plan based on your needs.</p>
+          <h1 id="page-title">Physical therapy in&nbsp;Taipei</h1>
+          <p class="hero-lead">Find us near Exit&nbsp;1 of Songjiang Nanjing MRT. Your therapist starts with an assessment and discusses exercise, manual therapy or treatment with clinic equipment.</p>
           <div class="action-row"><a class="button button-primary" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="hero">Request an Appointment on LINE <span aria-hidden="true">↗</span></a> <a class="button button-secondary" href="/en/services.html">See Treatment Options <span aria-hidden="true">→</span></a></div>
         </div>
         <div class="hero-visual">
@@ -84,7 +126,7 @@
         </div>
       </div>
     </section>
-    <section class="home-section care-section" aria-labelledby="treatments-title">
+    <section class="home-section care-section" id="care" aria-labelledby="treatments-title">
       <div class="layout-wrap wrap">
         <div class="section-heading">
           <h2 id="treatments-title">Treatment options</h2>
@@ -92,32 +134,162 @@
         </div>
         <div class="care-layout">
           <div class="care-list">
-            <a class="care-item" href="/en/services.html#exercise-therapy"><span><strong>Exercise therapy</strong><small>Individual or small-group sessions.</small></span><span class="care-arrow" aria-hidden="true">↗</span></a>
-            <a class="care-item" href="/en/services.html#manual-therapy"><span><strong>Manual therapy</strong><small>Hands-on treatment guided by your assessment.</small></span><span class="care-arrow" aria-hidden="true">↗</span></a>
-            <a class="care-item" href="/en/services.html#advanced-equipment"><span><strong>Treatment equipment</strong><small>Options include focused shockwave therapy and high-intensity laser therapy.</small></span><span class="care-arrow" aria-hidden="true">↗</span></a>
+            <a class="care-item" href="/en/services.html#exercise-therapy">
+              <span><strong>Exercise therapy</strong><small>Individual or small-group sessions, including SPS exercises, DNS and pelvic floor training.</small></span>
+              <span class="care-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="care-item" href="/en/services.html#manual-therapy">
+              <span><strong>Manual therapy</strong><small>Depending on your assessment, options include craniosacral therapy, visceral mobilization and lymph drainage therapy.</small></span>
+              <span class="care-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="care-item" href="/en/services.html#advanced-equipment">
+              <span><strong>Treatment equipment</strong><small>The clinic offers focused shockwave therapy, high-intensity laser therapy and KKT sound-wave treatment.</small></span>
+              <span class="care-arrow" aria-hidden="true">↗</span>
+            </a>
           </div>
           <figure class="care-photo"><img src="/images/clinic-room2.webp" alt="Treatment room at the Taipei clinic" width="507" height="676" loading="lazy"></figure>
         </div>
       </div>
     </section>
-    <section class="home-section team-feature" aria-labelledby="team-title">
+    <section class="home-section team-feature" id="team" aria-labelledby="team-title">
       <div class="layout-wrap wrap team-feature-layout">
         <div class="team-feature-copy">
-          <h2 id="team-title">Your physical therapist</h2>
-          <p class="large-copy">Po-tzu Liu, PT, leads the Taipei clinic and provides exercise therapy, manual therapy and treatment with clinic equipment.</p>
-          <a class="text-link" href="/en/team.html">Meet Po-tzu Liu <span aria-hidden="true">↗</span></a>
+          <h2 id="team-title">Our Taipei team</h2>
+          <p class="large-copy">Po-tzu Liu, PT, leads the Taipei clinic. The team provides assessments, manual therapy, exercise therapy and equipment-based treatment. When appropriate, the team can help connect you with other healthcare professionals.</p>
+          <a class="text-link" href="/en/team.html#medical-team">Meet Po-tzu Liu <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="team-portrait"><img src="/images/liu-po-zi.webp" alt="Po-tzu Liu, Taipei clinic director" width="577" height="1024" loading="lazy"></figure>
       </div>
     </section>
-    <section class="home-section" aria-labelledby="first-visit-title">
+    <section class="home-section clinic-section" aria-labelledby="clinic-title">
       <div class="layout-wrap wrap clinic-layout">
         <div class="clinic-copy">
-          <h2 id="first-visit-title">Your first assessment</h2>
-          <p>Think about when your symptoms began and which activities are harder now. Bring any relevant imaging reports, diagnoses or records from earlier treatment.</p>
+          <h2 id="clinic-title">Treatment and exercise spaces</h2>
+          <p>The clinic has treatment rooms, an exercise area and therapy equipment. When you message us on LINE, tell us what you would like assessed, share your preferred times and mention any relevant test results.</p>
           <a class="text-link" href="/en/contact.html">See Appointments and Directions <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="clinic-photo" data-moment="picture-develops"><img src="/images/clinic-detail1.webp" alt="Entrance to the clinic’s exercise area" width="635" height="551" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="home-section visit-section" id="visit" aria-labelledby="visit-title">
+      <div class="layout-wrap wrap visit-layout">
+        <div class="visit-intro">
+          <h2 id="visit-title">Visit the Taipei clinic</h2>
+          <p>Turn left from Exit 1 of Songjiang Nanjing MRT Station. We are on the third floor of Sanfeng Building. Use LINE to request a time for your assessment.</p>
+          <a class="button button-primary" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="home_visit">Request an Appointment on LINE <span aria-hidden="true">↗</span></a>
+          <figure class="visit-photo"><img src="/images/clinic-detail3.webp" alt="Outstanding Physiotherapy Clinic sign" width="676" height="507" loading="lazy"></figure>
+        </div>
+        <div class="visit-details">
+          <div>
+            <span>Address</span>
+            <strong>3F-2, No. 100, Sec. 2, Nanjing E. Rd., Zhongshan District, Taipei City</strong>
+            <small lang="zh-TW">台北市中山區南京東路二段100號3樓之2</small>
+            <a href="https://maps.google.com/?q=台北市中山區南京東路二段100號3樓之2" target="_blank" rel="noopener noreferrer" data-track-event="map_click" data-track-placement="home_visit">Open Google Maps <span aria-hidden="true">↗</span></a>
+          </div>
+          <div>
+            <span>Contact</span>
+            <strong><a href="tel:+886225213958">+886 2 2521 3958</a></strong>
+            <a href="mailto:outstanding.pt.taipei@gmail.com">Email the clinic <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="visit-schedule clinic-hours">
+          <div class="visit-schedule-heading">
+            <h3 id="visit-hours-title">Appointment hours</h3>
+            <p>Saturday and Sunday appointments end at 17:00.</p>
+          </div>
+          <table class="visit-hours-table" aria-labelledby="visit-hours-title" aria-describedby="visit-hours-note">
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col" aria-label="Monday">Mon</th>
+                <th scope="col" aria-label="Tuesday">Tue</th>
+                <th scope="col" aria-label="Wednesday">Wed</th>
+                <th scope="col" aria-label="Thursday">Thu</th>
+                <th scope="col" aria-label="Friday">Fri</th>
+                <th scope="col" aria-label="Saturday">Sat</th>
+                <th scope="col" aria-label="Sunday">Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00–12:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+              </tr>
+              <tr>
+                <th scope="row">13:00–17:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+              </tr>
+              <tr>
+                <th scope="row">18:00–21:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td class="closed"><span aria-hidden="true">—</span><span class="visually-hidden">No appointments</span></td>
+                <td class="closed"><span aria-hidden="true">—</span><span class="visually-hidden">No appointments</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="clinic-hours-legend">
+            <span><span class="schedule-legend-dot" aria-hidden="true"></span>Available</span>
+            <span><span aria-hidden="true">— </span>No appointments</span>
+          </p>
+          <p id="visit-hours-note">Your appointment time is confirmed by the clinic.</p>
+        </div>
+      </div>
+    </section>
+    <section class="home-section gallery-section-new" aria-labelledby="gallery-title">
+      <div class="layout-wrap wrap">
+        <div class="section-heading"><h2 id="gallery-title">Inside the clinic</h2></div>
+        <div class="photo-grid wall">
+          <figure class="photo-grid-large"><img src="/images/clinic-room4.webp" alt="Treatment table at the Taipei clinic" width="635" height="476" loading="lazy"></figure>
+          <figure><img src="/images/clinic-room3.webp" alt="Physical therapy equipment at the Taipei clinic" width="635" height="476" loading="lazy"></figure>
+          <figure><img src="/images/clinic-detail2.webp" alt="Exercise ball and chair at the Taipei clinic" width="635" height="476" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+    <section class="home-section faq-section-new" aria-labelledby="faq-title">
+      <div class="layout-wrap wrap faq-layout">
+        <div>
+          <h2 id="faq-title">Your first visit</h2>
+          <figure class="faq-photo"><img src="/images/495092663_122101828238856279_7921646023192504406_n.webp" alt="Seating in the clinic waiting area" width="676" height="507" loading="lazy"></figure>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How do I make an appointment?</summary>
+            <p>Send your main concern, preferred times and contact details on LINE. The clinic will reply to confirm your appointment. You can also call the clinic.</p>
+          </details>
+          <details>
+            <summary>What should I bring to my first visit?</summary>
+            <p>Note when your symptoms began and which daily activities or sports are affected. Bring any relevant imaging reports, diagnoses or records from past treatment.</p>
+          </details>
+          <details>
+            <summary>How is my treatment plan decided?</summary>
+            <p>Your physical therapist assesses your symptoms, movement and goals in person. The plan may include manual therapy, exercise, equipment-based treatment or exercises to do at home.</p>
+          </details>
+          <details>
+            <summary>What services does the clinic offer?</summary>
+            <p>The Taipei clinic offers exercise therapy, manual therapy and equipment-based treatment. Options include spinal decompression exercises (SPS), Dynamic Neuromuscular Stabilization (DNS) and pelvic floor muscle training.</p>
+          </details>
+          <details>
+            <summary>How do I get to the Taipei clinic?</summary>
+            <p>Turn left from Exit 1 of Songjiang Nanjing MRT Station. The clinic is at 3F-2, No. 100, Sec. 2, Nanjing E. Rd., Zhongshan District, Taipei City.</p>
+          </details>
+          <a class="text-link" href="https://lin.ee/jYtExDW" target="_blank" rel="noopener noreferrer" data-track-event="line_booking_click" data-track-placement="faq">Request an Appointment on LINE <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
@@ -134,6 +306,7 @@
           <a href="/en/services.html">Services</a>
           <a href="/en/team.html">Therapist</a>
           <a href="/en/contact.html">Appointments</a>
+          <a href="https://www.facebook.com/profile.php?id=61575688389384" target="_blank" rel="noopener noreferrer" data-track-event="social_click" data-track-platform="facebook" data-track-placement="footer">Facebook <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
       <div class="footer-bottom">
