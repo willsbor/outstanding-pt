@@ -84,16 +84,34 @@ html[lang="en"] {
   overflow-wrap: anywhere;
 }
 
-.site-english .clinic-hours {
+.site-english .clinic-hours .visit-hours-table {
   margin-top: 20px;
 }
 
-.site-english .clinic-hours dt {
-  font-weight: 700;
+.site-english .clinic-hours .visit-hours-table th {
+  font-size: clamp(11px, 1.5vw, 15px);
+  padding-inline: 1px;
 }
 
-.site-english .clinic-hours dd {
-  margin: 0 0 16px;
+.site-english .clinic-hours .visit-hours-table thead th:first-child {
+  width: 27%;
+}
+
+.site-english .clinic-hours .visit-hours-table td:not(.closed)::before {
+  width: clamp(12px, 1.5vw, 18px);
+  height: clamp(12px, 1.5vw, 18px);
+}
+
+.site-english .clinic-hours-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+
+.site-english .clinic-hours-legend .schedule-legend-dot {
+  background: #202c34;
 }
 
 @media (min-width: 1024px) {
