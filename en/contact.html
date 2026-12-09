@@ -110,15 +110,59 @@
           </address>
           <a class="text-link" href="https://maps.google.com/?q=台北市中山區南京東路二段100號3樓之2" target="_blank" rel="noopener noreferrer" data-track-event="map_click" data-track-placement="contact_map">Open Google Maps <span aria-hidden="true">↗</span></a>
         </div>
-        <div>
+        <div class="clinic-hours">
           <h2 id="hours-title">Appointment hours</h2>
-          <dl class="clinic-hours" aria-labelledby="hours-title">
-            <dt>Monday to Friday</dt>
-            <dd>09:00–12:00, 13:00–17:00, 18:00–21:00</dd>
-            <dt>Saturday and Sunday</dt>
-            <dd>09:00–12:00, 13:00–17:00</dd>
-          </dl>
-          <p>Your available time is confirmed by the clinic.</p>
+          <table class="visit-hours-table" aria-labelledby="hours-title" aria-describedby="hours-note">
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col" aria-label="Monday">Mon</th>
+                <th scope="col" aria-label="Tuesday">Tue</th>
+                <th scope="col" aria-label="Wednesday">Wed</th>
+                <th scope="col" aria-label="Thursday">Thu</th>
+                <th scope="col" aria-label="Friday">Fri</th>
+                <th scope="col" aria-label="Saturday">Sat</th>
+                <th scope="col" aria-label="Sunday">Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00–12:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+              </tr>
+              <tr>
+                <th scope="row">13:00–17:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+              </tr>
+              <tr>
+                <th scope="row">18:00–21:00</th>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td><span class="visually-hidden">Available</span></td>
+                <td class="closed"><span aria-hidden="true">—</span><span class="visually-hidden">No appointments</span></td>
+                <td class="closed"><span aria-hidden="true">—</span><span class="visually-hidden">No appointments</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="clinic-hours-legend">
+            <span><span class="schedule-legend-dot" aria-hidden="true"></span>Available</span>
+            <span><span aria-hidden="true">— </span>No appointments</span>
+          </p>
+          <p id="hours-note">Your appointment time is confirmed by the clinic.</p>
         </div>
       </div>
     </section>
