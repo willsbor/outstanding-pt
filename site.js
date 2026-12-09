@@ -1,22 +1,25 @@
 document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.site-nav');
   const toggle = document.querySelector('.nav-toggle');
-  const pageName = location.pathname.split('/').pop() || 'index.html';
-  const currentPage = pageName === 'index.html' ? '/' : pageName;
+  const currentPage = location.pathname.replace(/\/index\.html$/, '/');
+  const openMenuLabel = toggle?.getAttribute('aria-label') || '開啟選單';
+  const closeMenuLabel = toggle?.dataset.closeLabel || '關閉選單';
   nav?.querySelectorAll('a').forEach(link => {
-    if (link.getAttribute('href') === currentPage) link.setAttribute('aria-current', 'page');
+    if (link.origin === location.origin && link.pathname === currentPage) {
+      link.setAttribute('aria-current', 'page');
+    }
   });
   const closeMenu = () => {
     nav?.classList.remove('is-open');
     toggle?.setAttribute('aria-expanded', 'false');
-    toggle?.setAttribute('aria-label', '開啟選單');
+    toggle?.setAttribute('aria-label', openMenuLabel);
     document.body.classList.remove('menu-open');
   };
   toggle?.addEventListener('click', () => {
     const open = !nav.classList.contains('is-open');
     nav.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? '關閉選單' : '開啟選單');
+    toggle.setAttribute('aria-label', open ? closeMenuLabel : openMenuLabel);
     document.body.classList.toggle('menu-open', open);
   });
   nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));

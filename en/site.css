@@ -1,0 +1,142 @@
+html[lang="en"] {
+  scroll-behavior: auto;
+}
+
+.site-english .site-brand {
+  min-height: 44px;
+}
+
+.site-english .brand-mark {
+  margin-inline-start: 5px;
+}
+
+.site-english .skip-link {
+  left: calc((100% - var(--edge)) / 2);
+}
+
+.site-english .hero-layout,
+.site-english .care-layout,
+.site-english .clinic-layout,
+.site-english .team-feature-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.site-english .home-hero h1 {
+  font-size: clamp(42px, 5.4vw, 76px);
+}
+
+.site-english .therapist-hero .hero-visual img {
+  object-position: center top;
+}
+
+.site-english .care-item {
+  grid-template-columns: minmax(0, 1fr) 26px;
+}
+
+.site-english .site-footer {
+  min-height: 0;
+}
+
+.site-english .site-footer a:focus-visible {
+  outline-color: #fff;
+}
+
+.site-english .clinic-information {
+  background: var(--surface);
+}
+
+.site-english .clinic-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.site-english .clinic-columns-visit {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(36px, 8vw, 110px);
+}
+
+.site-english .clinic-columns h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.site-english .clinic-columns article {
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 100px;
+}
+
+.site-english .clinic-list {
+  margin: 20px 0 0;
+  padding-left: 1.25rem;
+}
+
+.site-english .clinic-list li + li {
+  margin-top: 8px;
+}
+
+.site-english .clinic-columns address {
+  margin: 20px 0;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+.site-english .clinic-hours {
+  margin-top: 20px;
+}
+
+.site-english .clinic-hours dt {
+  font-weight: 700;
+}
+
+.site-english .clinic-hours dd {
+  margin: 0 0 16px;
+}
+
+@media (min-width: 1024px) {
+  .site-english .hero-layout,
+  .site-english .clinic-layout,
+  .site-english .team-feature-layout {
+    align-items: start;
+  }
+
+  .site-english .home-section {
+    min-height: calc(100svh - 76px);
+    padding: 48px 0;
+  }
+
+  .site-english .care-photo,
+  .site-english .care-photo img {
+    height: 500px;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-english .hero-layout,
+  .site-english .care-layout,
+  .site-english .clinic-layout,
+  .site-english .team-feature-layout,
+  .site-english .clinic-columns,
+  .site-english .clinic-columns-visit,
+  .site-english .footer-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-english .button {
+    gap: 12px;
+    white-space: normal;
+  }
+
+  .site-english .footer-links {
+    row-gap: 0;
+  }
+
+  .site-english .footer-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

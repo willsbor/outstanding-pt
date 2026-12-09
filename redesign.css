@@ -25,6 +25,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .site-nav a::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .24s}
 .site-nav a:hover,.site-nav a[aria-current=page]{color:var(--blue)!important}
 .site-nav a:hover::after,.site-nav a[aria-current=page]::after{transform:scaleX(1)}
+.site-nav .language-switch{color:var(--blue)!important}
 .nav-booking,.button-primary{display:inline-flex;align-items:center;justify-content:space-between;gap:25px;min-height:48px;padding:11px 21px;border:1px solid var(--blue);border-radius:4px;background:var(--blue);color:#fff!important;font-size:15px;font-weight:700;text-decoration:none!important;white-space:nowrap;transition:transform .2s,background .2s}
 .nav-booking:hover,.button-primary:hover{background:var(--blue-dark);transform:translateY(-2px)}
 .nav-booking:active,.button-primary:active{transform:translateY(1px)}
