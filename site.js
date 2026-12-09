@@ -1,7 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.site-nav');
   const toggle = document.querySelector('.nav-toggle');
-  const currentPage = location.pathname.split('/').pop() || 'index.html';
+  const pageName = location.pathname.split('/').pop() || 'index.html';
+  const currentPage = pageName === 'index.html' ? '/' : pageName;
   nav?.querySelectorAll('a').forEach(link => {
     if (link.getAttribute('href') === currentPage) link.setAttribute('aria-current', 'page');
   });
