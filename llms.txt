@@ -9,3 +9,10 @@
 - [醫療團隊](https://outstandingpt.com/team.html): 治療師與專長。
 - [聯絡與預約](https://outstandingpt.com/contact.html): LINE、電話、交通及預約時間。
 - [最新消息](https://outstandingpt.com/news.html): 診所公告與動態。
+
+## English
+
+- [Clinic overview](https://outstandingpt.com/en/): Physical therapy services and location in Taipei.
+- [Treatment services](https://outstandingpt.com/en/services.html): Assessment, exercise therapy, manual therapy and treatment equipment.
+- [Physical therapist](https://outstandingpt.com/en/team.html): Taipei clinic director and areas of practice.
+- [Appointments and directions](https://outstandingpt.com/en/contact.html): LINE appointment requests, contact details and directions from Songjiang Nanjing MRT.
